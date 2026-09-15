@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="styles.css" />
+	<title>Estimate Form</title>
+</head>
+<body>
+    <header class="form-header">
+        <h1>Estimate Form</h1>
+        <h2>Please provide the necessary details to receive an estimate.</h2>
+    </header>
+    <div class="survey-form">
+        <form action="submit_estimate.php" method="POST">
+            <fieldset class="contact-info">  
+                <legend>Contact Information</legend>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required />
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" />
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required />
+            </fieldset>
+            
+            <fieldset class="fence-info">
+                <legend>Fence Information</legend>
+                <label for="fence-type">Fence Type:</label>
+                <select id="fence-type" name="fence-type" required>
+                    <option value="" disabled selected>Select One</option>
+                    <option value="farm">Farm</option>
+                    <option value="privacy">Privacy</option>
+                    <option value="chain-link">Chain Link</option>
+                    <option value="ornamental">Ornamental</option>
+                    <option value="combination">Combination</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="length">Fence Length (in feet):</label>
+                <input type="number" id="length" name="length"/>
+            </fieldset>
+            <button type="submit" class="submit">Submit</button>
+            <footer></footer>
+        </form>
+    </div>
+</body>
+</html>
