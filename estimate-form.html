@@ -15,14 +15,14 @@
         <form action="submit_estimate.php" method="POST">
             <fieldset class="contact-info">  
                 <legend>Contact Information</legend>
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required />
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your name"/>
                 
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" />
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email"/>
 
-                <label for="phone">Phone:</label>
-                <input type="tel" id="phone" name="phone" required />
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number"/>
             </fieldset>
             
             <fieldset class="fence-info">
@@ -39,7 +39,7 @@
                 </select>
 
                 <label for="length">Fence Length (in feet):</label>
-                <input type="number" id="length" name="length"/>
+                <input type="number" id="length" name="length" required placeholder="Enter fence length"/>
             </fieldset>
             <button type="submit" class="submit">Submit</button>
             <footer></footer>
