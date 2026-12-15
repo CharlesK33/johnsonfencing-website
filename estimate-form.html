@@ -9,10 +9,11 @@
 <body>
     <header class="form-header">
         <h1>Estimate Form</h1>
-        <h2>Please provide the necessary details to receive an estimate.</h2>
+        <h2>Please provide the necessary details below and you will recieve a call about an estimate.</h2>
     </header>
     <div class="survey-form">
-        <form action="submit_estimate.php" method="POST">
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="c8caa20f-1817-4cf8-8821-c8ed17c79bfb">
             <fieldset class="contact-info">  
                 <legend>Contact Information</legend>
                 <label for="name">Name</label>

@@ -268,3 +268,55 @@ fieldset {
     border-radius: 10px;
     margin-bottom: 10px;
 }
+
+.slider {
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+    
+}
+
+.slider img {
+    margin: auto;
+    width: clamp(280px, 30%, 400px);
+    aspect-ratio: 1 / 1;
+    display: none;
+}
+
+img.displaySlide{
+    display: block;
+    animation-name: fade;
+    animation-duration: 2s;
+}
+
+.slider button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.prev{
+    left: 37%;
+    padding: 40px 10px;
+    border: none;
+    font-size: 2em;
+    color: grey;
+    background-color: hsl(0, 0%, 0%, 0.5);
+    cursor: pointer;
+}
+
+.next{
+    right: 37%;
+    padding: 40px 10px;
+    border: none;
+    font-size: 2em;
+    color: grey;
+    background-color: hsl(0, 0%, 0%, 0.5);
+    cursor: pointer;
+}
+
+@keyframes fade {
+    from {opacity: .6}
+    to {opacity: 1}
+}
