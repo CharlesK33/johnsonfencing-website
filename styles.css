@@ -271,17 +271,28 @@ fieldset {
 
 .slider {
     position: relative;
-    width: 100%;
+    width: 35vw;
     margin: auto;
     overflow: hidden;
     
 }
 
-.slider img {
+@media (max-width: 768px) {
+    .slider {
+        width: 80vw;
+    }
+}
+
+.slides img{
     margin: auto;
-    width: clamp(280px, 30%, 400px);
+    width: clamp(280px, 100%, 800px);
     aspect-ratio: 1 / 1;
     display: none;
+}
+
+.slides {
+    width: fit-content;
+    margin: auto;
 }
 
 img.displaySlide{
@@ -297,7 +308,7 @@ img.displaySlide{
 }
 
 .prev{
-    left: 37%;
+    left: 0%;
     padding: 40px 10px;
     border: none;
     font-size: 2em;
@@ -307,7 +318,7 @@ img.displaySlide{
 }
 
 .next{
-    right: 37%;
+    right: 0%;
     padding: 40px 10px;
     border: none;
     font-size: 2em;
